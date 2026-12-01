@@ -5,10 +5,10 @@ Um estúdio independente de apps para Android. Criamos telas iniciais diferentes
 ## Aether Tiles
 
 URL: https://vivapane.com/pt/aether-tiles/
-Status: Teste fechado no Google Play
+Status: Disponível no Google Play
 Preço: Grátis, sem anúncios
 Requisitos: Android 10 ou superior
-Versão 1.5.3
+Versão 1.6
 
 O Aether Tiles substitui a tela inicial do seu Android por uma grade de blocos. Cada bloco mostra informações ao vivo: a hora com o mostrador que você escolher, seu próximo compromisso, quanto resta de bateria, o clima da sua cidade ou a música que está tocando, com botões para pausar.
 Os blocos têm um acabamento de vidro sobre o seu papel de parede e uma linha fina de luz que percorre devagar as bordas. Essa luz também avisa: fica verde enquanto carrega, vermelha com pouca bateria e gira em âmbar no app que tem mensagens não lidas.
@@ -45,8 +45,8 @@ Todas são opcionais: notificações (contadores, luz e painel), agenda (próxim
 **Como volto para a minha tela inicial de sempre?**
 Com um toque nas configurações do Aether Tiles, ou em Configurações do Android, Apps padrão.
 
-**Como posso testar?**
-Está em teste fechado no Google Play. Siga os passos ao lado do botão «Quero testar»: primeiro você entra no grupo «aether-tiles-testers» nos Grupos do Google e depois aceita o teste no Play.
+**Onde eu baixo?**
+Está no Google Play para todo mundo, grátis e sem anúncios. Toque em “Baixar no Google Play”, instale e escolha o Aether Tiles como tela inicial.
 
 ## Hopsie
 
