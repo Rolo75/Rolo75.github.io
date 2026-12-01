@@ -52,7 +52,7 @@ Con un tocco dalle impostazioni di Aether Tiles, oppure in Impostazioni di Andro
 
 URL: https://vivapane.com/it/hopsie/
 Stato: Test chiuso su Google Play
-Prezzo: 3,99 € (pagamento unico). Gratis per i tester fino al 28 novembre.
+Prezzo: 3,99 € (pagamento unico). Gratis per i tester con un codice: chiedilo via email.
 Requisiti: Android 8 o successivo
 Versione 1.0.2
 
@@ -76,7 +76,7 @@ L'app non ha il permesso di internet: non può inviare nulla fuori dal telefono.
 Una schermata home per Android dove ogni app è un personaggio che reagisce alle sue notifiche, chiacchiera e ti aiuta a rispondere.
 
 **Quanto costa e quando esce?**
-3,99 €, una sola volta, senza abbonamenti né acquisti in-app. Prima passa da un test chiuso su Google Play: unisciti al gruppo «hopsie-testers» su Google Gruppi e poi tocca «Voglio provarla».
+3,99 €, una sola volta, senza abbonamenti né acquisti in-app. Prima passa da un test chiuso su Google Play: unisciti al gruppo «hopsie-testers» su Google Gruppi e poi tocca «Voglio provarla». Se sei nel gruppo dei tester, scrivi a aetherandroid75@gmail.com e ti mandiamo un codice per averla gratis.
 
 **Ha bisogno di internet o raccoglie dati?**
 No. L'app non ha il permesso di internet, né pubblicità, né statistiche.

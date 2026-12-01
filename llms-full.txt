@@ -52,7 +52,7 @@ It's on Google Play for everyone, free and with no ads. Tap “Get it on Google 
 
 URL: https://vivapane.com/hopsie/
 Status: Closed testing on Google Play
-Price: €3.99 (one-time). Free for testers until 28 November.
+Price: €3.99 (one-time). Free for testers with a code: ask for it by email.
 Requirements: Android 8 or later
 Version 1.0.2
 
@@ -76,7 +76,7 @@ The app has no internet permission: it can't send anything off your phone. Notif
 An Android home screen where every app is a character that reacts to its notifications, chats and helps you reply.
 
 **How much is it and when is it out?**
-€3.99, paid once, no subscriptions or in-app purchases. It goes through a closed test on Google Play first: join the “hopsie-testers” group on Google Groups, then tap “I want to try it”.
+€3.99, paid once, no subscriptions or in-app purchases. It goes through a closed test on Google Play first: join the “hopsie-testers” group on Google Groups, then tap “I want to try it”. If you're in the testers group, write to aetherandroid75@gmail.com and we'll send you a code to get it for free.
 
 **Does it need internet or collect data?**
 No. The app has no internet permission, no ads and no analytics.

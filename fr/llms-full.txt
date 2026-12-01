@@ -52,7 +52,7 @@ Elle est sur Google Play pour tout le monde, gratuite et sans publicité. Touche
 
 URL: https://vivapane.com/fr/hopsie/
 Statut: Test fermé sur Google Play
-Prix: 3,99 € (paiement unique). Gratuit pour les testeurs jusqu'au 28 novembre.
+Prix: 3,99 € (paiement unique). Gratuit pour les testeurs avec un code : demande-le par e-mail.
 Configuration requise: Android 8 ou plus récent
 Version 1.0.2
 
@@ -76,7 +76,7 @@ L'appli n'a pas l'autorisation internet : elle ne peut rien envoyer hors du tél
 Un écran d'accueil Android où chaque appli est un personnage qui réagit à ses notifications, bavarde et t'aide à répondre.
 
 **Combien ça coûte et quand sort-il ?**
-3,99 €, en une fois, sans abonnement ni achats intégrés. Il passe d'abord par un test fermé sur Google Play : rejoins le groupe « hopsie-testers » sur Google Groups, puis touche « Je veux l'essayer ».
+3,99 €, en une fois, sans abonnement ni achats intégrés. Il passe d'abord par un test fermé sur Google Play : rejoins le groupe « hopsie-testers » sur Google Groups, puis touche « Je veux l'essayer ». Si tu fais partie du groupe de testeurs, écris à aetherandroid75@gmail.com et on t'envoie un code pour l'avoir gratuitement.
 
 **A-t-il besoin d'internet ou collecte-t-il des données ?**
 Non. L'appli n'a ni autorisation internet, ni publicité, ni statistiques.
